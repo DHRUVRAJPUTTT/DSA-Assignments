@@ -1,0 +1,47 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ques5",
+            "request": "launch",
+            "mainClass": "ques5",
+            "projectName": "ASSIGNMENT_3_56747b6a"
+        },
+        {
+            "type": "java",
+            "name": "PostfixEvaluator",
+            "request": "launch",
+            "mainClass": "PostfixEvaluator",
+            "projectName": "ASSIGNMENT_3_56747b6a"
+        },
+        {
+            "type": "java",
+            "name": "InfixToPostfixConverter",
+            "request": "launch",
+            "mainClass": "InfixToPostfixConverter",
+            "projectName": "ASSIGNMENT_3_56747b6a"
+        },
+        {
+            "name": "GCC Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/a.out",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "build",
+            "internalConsoleOptions": "openOnSessionStart"
+        }
+    ]
+}
